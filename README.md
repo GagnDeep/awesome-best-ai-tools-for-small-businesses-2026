@@ -176,6 +176,13 @@ Lemlist is a cold email outreach platform that combines AI personalization at sc
 
 **Tags:** `marketing` `lead-capture` `personalization` `landing-pages` `CTAs`
 
+
+### Sofia
+
+**Website:** [https://www.sofia-post.com/en](https://www.sofia-post.com/en)
+**Tags:** `marketing` `social-media` `scheduling`
+
+Sofia turns photos into editable social media captions for small businesses. A café owner can send a picture of the daily special on WhatsApp, check the suggested wording and schedule the post before the lunch rush. A shared calendar shows what is already planned, and the owner can check how individual posts performed. The free plan covers four posts per network each month. The WhatsApp workflow lets staff start a draft where they already share photos, without moving the images to a desktop first.
 ConvertFlow is an AI-powered website personalization and lead capture platform that helps small businesses convert more visitors into email subscribers and leads through behavior-triggered popups, forms, and landing pages. Its AI analyzes visitor behavior in real time and serves the most relevant offer — a discount code, content upgrade, or appointment booking widget — based on referral source, time on page, and scroll depth. The no-code builder lets you create targeted CTAs in minutes with branching logic that adapts to each visitor segment. ConvertFlow integrates with every major email marketing platform and CRM, ensuring captured leads flow directly into your existing tools. Excellent for e-commerce stores, course creators, local service businesses, and SaaS startups looking to boost conversion rates without hiring a developer or redesigning their website.
 
 ---
